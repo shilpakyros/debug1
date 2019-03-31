@@ -1,0 +1,20 @@
+apb_master.v
+      apb.v
+      DM_ace.v
+      dmi_adapter.v
+      dmi_address_decoder.v
+      dmi_data_register.v
+      dmi_request.v
+      dmi_response_buffer.v
+      dmi_transaction_fsm.v
+      dm_program_buffer.v
+      DM_reg.v
+      dm_reset_ctrl.v
+      DTM_bypass.v
+      DTM_cdc.v
+      hart_fsm.v
+      jtag_idcode_dr.v
+      jtag_ir.v
+      jtag_tap_controller.v
+      jtag_tdo_mux.v
+      sync_2ff.v
